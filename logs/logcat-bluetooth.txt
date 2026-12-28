@@ -1,0 +1,105 @@
+# Sanitized: Bluetooth addresses replaced (AA..01 = the watch, BB..01 = the phone's controller, CC.. = other nearby devices);
+# long hex payloads truncated. Captured 2026-12-28, Sailfish OS 5.2.0.22, appsupport-bridge-bt 0.9.8-1.6.1, bridge debug on.
+# Source: AppSupport logcat -v threadtime, filtered to Bluetooth/Binder lines
+12-28 22:29:16.990 15189 15199 W Binder  : Caught a RuntimeException from the binder stub implementation.
+12-28 22:29:16.990 15189 15199 W Binder  : android.os.BadParcelableException: Parcel data not fully consumed, unread size: 112
+12-28 22:29:16.990 15189 15199 W Binder  : 	at android.os.Parcel.enforceNoDataAvail(Parcel.java:1059)
+12-28 22:29:16.990 15189 15199 W Binder  : 	at android.bluetooth.IBluetooth$Stub.onTransact(IBluetooth.java:1263)
+12-28 22:29:16.990 15189 15199 W Binder  : 	at android.os.Binder.execTransactInternal(Binder.java:1505)
+12-28 22:29:16.990 15189 15199 W Binder  : 	at android.os.Binder.execTransact(Binder.java:1444)
+12-28 22:29:25.159   141   141 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-28 22:29:25.208 14715 14715 D SettingsActivity: Switching to fragment com.android.settings.bluetooth.BluetoothPairingDetail
+12-28 22:29:25.208 14715 14715 D SubSettings: Launching fragment com.android.settings.bluetooth.BluetoothPairingDetail
+12-28 22:29:25.213 14715 14715 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.bluetooth.BluetoothDeviceRenamePreferenceController
+12-28 22:29:25.230 14715 14715 D BluetoothPairingDetail: NO dashboard tiles for BluetoothPairingDetail
+12-28 22:29:25.230 14715 14715 D BluetoothPairingDetail: All preferences added, reporting fully drawn
+12-28 22:29:25.234 14715 14715 D LocalBluetoothProfileManager: LocalBluetoothProfileManager construction complete
+12-28 22:29:25.235 14715 14715 D LocalBluetoothProfileManager: Adding local Hearing Aid profile
+12-28 22:29:25.242 14715 14715 D LocalBluetoothProfileManager: Current Profiles[]
+12-28 22:29:25.243 14715 14715 D LocalBluetoothProfileManager: New Profiles[]
+12-28 22:29:25.243 14715 14715 D CachedBluetoothDevice: updating profiles for XX:XX:XX:XX:AA:01
+12-28 22:29:25.246 14715 14715 V CachedBluetoothDevice: Class: 0
+12-28 22:29:25.246 14715 14715 V CachedBluetoothDevice: UUID:
+12-28 22:29:25.246 14715 14715 V CachedBluetoothDevice:   0000110a-0000-1000-8000-00805f9b34fb
+12-28 22:29:25.246 14715 14715 V CachedBluetoothDevice:   0000110e-0000-1000-8000-00805f9b34fb
+12-28 22:29:25.246 14715 14715 V CachedBluetoothDevice:   00001112-0000-1000-8000-00805f9b34fb
+12-28 22:29:25.246 14715 14715 V CachedBluetoothDevice:   0000111e-0000-1000-8000-00805f9b34fb
+12-28 22:29:25.246 14715 14715 V CachedBluetoothDevice:   0000111f-0000-1000-8000-00805f9b34fb
+12-28 22:29:25.246 14715 14715 V CachedBluetoothDevice:   0000ae00-ebae-4526-9511-8357c35d7be2
+12-28 22:29:25.246 14715 14715 V CachedBluetoothDevice:   5e8945b0-9525-11e3-a5e2-0800200c9a66
+12-28 22:29:25.246 14715 14715 V CachedBluetoothDevice:   cb9ccfd8-9e75-4773-ad00-08dd1df39c13
+12-28 22:29:25.246 14715 14715 D BluetoothAdapter: getActiveDevices(profile= HEARING_AID)
+12-28 22:29:25.247 15189 15199 I BluetoothAdapterService: getActiveDevices: Hearing Aid devices: Left[null] - Right[null]
+12-28 22:29:25.270 14715 14715 D BluetoothAdapter: enable(): BT already enabled!
+12-28 22:29:25.274 15189 15199 I BluetoothAdapterService: startDiscovery: from uid/pid=1000/14715
+12-28 22:29:25.277 15189 15210 I bt_bta_sd: system/bta/dm/bta_dm_device_search.cc:853 bta_dm_search_sm_execute: state:BTA_DM_SEARCH_IDLE, event:BTA_DM_API_SEARCH_EVT[0x0]
+12-28 22:29:25.278 15189 15210 E bt_btm_ble: system/stack/btm/btm_ble_gap.cc:1559 btm_ble_scan_filt_param_cfg_evt: 4
+12-28 22:29:25.278 15189 15210 E bt_btm_ble: system/stack/btm/btm_ble_gap.cc:1559 btm_ble_scan_filt_param_cfg_evt: 4
+12-28 22:29:25.278 15189 15210 W bluetooth: system/stack/btm/btm_inq.cc:1143 btm_clr_inq_result_flt: Memory being reset multiple times
+12-28 22:29:25.285 15189 15210 E bt_btu_hcif: system/stack/btu/btu_hcif.cc:1013 btu_hcif_hdl_command_complete: Command complete for opcode:0x2041 should not be handled here
+12-28 22:29:25.287 15189 15210 E bt_btu_hcif: system/stack/btu/btu_hcif.cc:1013 btu_hcif_hdl_command_complete: Command complete for opcode:0x2042 should not be handled here
+12-28 22:29:25.288 15189 15216 E bluetooth: system/gd/hci/hci_layer.cc:234 handle_command_response: 0x%02hx (%s) was not expecting %s event
+12-28 22:29:25.296 15189 15210 E bt_btu_hcif: system/stack/btu/btu_hcif.cc:1013 btu_hcif_hdl_command_complete: Command complete for opcode:0xc3a should not be handled here
+12-28 22:29:25.307 14715 14715 D BluetoothAdapter: HEARING_AID connected
+12-28 22:29:25.858 15189 15216 I bt_btif_dm: system/btif/src/btif_dm.cc:1480 btif_dm_search_devices_evt: xx:xx:xx:xx:52:0e CoD: 0x000000 -> 0x001f00
+12-28 22:29:25.876 15189 15219 I BluetoothRemoteDevices: deviceFoundCallback: Remote Address is:XX:XX:XX:XX:52:0E
+12-28 22:29:25.884 14715 14715 D BluetoothAdapter: getActiveDevices(profile= HEARING_AID)
+12-28 22:29:25.887 15189 15199 I BluetoothAdapterService: getActiveDevices: Hearing Aid devices: Left[null] - Right[null]
+12-28 22:29:25.890 14715 14715 D BluetoothEventManager: DeviceFoundHandler created new CachedBluetoothDevice XX:XX:XX:XX:52:0E
+12-28 22:29:25.977 15189 15216 I bt_btif_dm: system/btif/src/btif_dm.cc:1480 btif_dm_search_devices_evt: xx:xx:xx:xx:56:07 CoD: 0x000000 -> 0x001f00
+12-28 22:29:25.979 15189 15219 I BluetoothRemoteDevices: deviceFoundCallback: Remote Address is:XX:XX:XX:XX:56:07
+12-28 22:29:25.989 14715 14715 D BluetoothAdapter: getActiveDevices(profile= HEARING_AID)
+12-28 22:29:25.991 15189 15199 I BluetoothAdapterService: getActiveDevices: Hearing Aid devices: Left[null] - Right[null]
+12-28 22:29:25.995 14715 14715 D BluetoothEventManager: DeviceFoundHandler created new CachedBluetoothDevice XX:XX:XX:XX:56:07
+12-28 22:29:26.235 15189 15216 I bt_btif_dm: system/btif/src/btif_dm.cc:1480 btif_dm_search_devices_evt: xx:xx:xx:xx:77:81 CoD: 0x000000 -> 0x001f00
+12-28 22:29:26.238 15189 15219 I BluetoothRemoteDevices: deviceFoundCallback: Remote Address is:XX:XX:XX:XX:77:81
+12-28 22:29:26.246 14715 14715 D BluetoothAdapter: getActiveDevices(profile= HEARING_AID)
+12-28 22:29:26.248 15189 15199 I BluetoothAdapterService: getActiveDevices: Hearing Aid devices: Left[null] - Right[null]
+12-28 22:29:26.252 14715 14715 D BluetoothEventManager: DeviceFoundHandler created new CachedBluetoothDevice XX:XX:XX:XX:77:81
+12-28 22:29:27.644 15189 15216 I bt_btif_dm: system/btif/src/btif_dm.cc:1480 btif_dm_search_devices_evt: xx:xx:xx:xx:ea:a4 CoD: 0x000000 -> 0x001f00
+12-28 22:29:27.645 15189 15216 I bt_btif_dm: system/btif/src/btif_dm.cc:1561 btif_dm_search_devices_evt: EIR UUIDs for xx:xx:xx:xx:ea:a4:
+12-28 22:29:27.645 15189 15216 I bt_btif_dm: system/btif/src/btif_dm.cc:1564 btif_dm_search_devices_evt: 0000ffa0-0000-1000-8000-00805f9b34fb
+12-28 22:29:27.653 15189 15219 I BluetoothRemoteDevices: deviceFoundCallback: Remote Address is:XX:XX:XX:XX:EA:A4
+12-28 22:29:27.656 14715 14715 D BluetoothAdapter: getActiveDevices(profile= HEARING_AID)
+12-28 22:29:27.658 15189 15199 I BluetoothAdapterService: getActiveDevices: Hearing Aid devices: Left[null] - Right[null]
+12-28 22:29:27.659 14715 14715 D BluetoothEventManager: DeviceFoundHandler created new CachedBluetoothDevice XX:XX:XX:XX:EA:A4
+12-28 22:29:30.758 15189 15210 I bt_btif_dm: system/btif/src/btif_dm.cc:1480 btif_dm_search_devices_evt: xx:xx:xx:xx:60:05 CoD: 0x000000 -> 0x08243c
+12-28 22:29:30.761 15189 15219 I BluetoothRemoteDevices: deviceFoundCallback: Remote Address is:XX:XX:XX:XX:60:05
+12-28 22:29:30.765 14715 14715 D BluetoothAdapter: getActiveDevices(profile= HEARING_AID)
+12-28 22:29:30.765 15189 15447 I BluetoothAdapterService: getActiveDevices: Hearing Aid devices: Left[null] - Right[null]
+12-28 22:29:30.769 14715 14715 D BluetoothEventManager: DeviceFoundHandler created new CachedBluetoothDevice XX:XX:XX:XX:60:05
+12-28 22:29:32.085 15189 15210 I bt_btif_dm: system/btif/src/btif_dm.cc:1480 btif_dm_search_devices_evt: xx:xx:xx:xx:6a:6f CoD: 0x000000 -> 0x1c0424
+12-28 22:29:32.092 15189 15219 I BluetoothRemoteDevices: deviceFoundCallback: Remote Address is:XX:XX:XX:XX:6A:6F
+12-28 22:29:32.101 14715 14715 D BluetoothAdapter: getActiveDevices(profile= HEARING_AID)
+12-28 22:29:32.103 15189 15447 I BluetoothAdapterService: getActiveDevices: Hearing Aid devices: Left[null] - Right[null]
+12-28 22:29:32.106 14715 14715 D BluetoothEventManager: DeviceFoundHandler created new CachedBluetoothDevice XX:XX:XX:XX:6A:6F
+12-28 22:29:33.479 15189 15210 I bt_btif_dm: system/btif/src/btif_dm.cc:1480 btif_dm_search_devices_evt: xx:xx:xx:xx:8a:1b CoD: 0x000000 -> 0x3c0420
+12-28 22:29:33.482 15189 15219 I BluetoothRemoteDevices: deviceFoundCallback: Remote Address is:XX:XX:XX:XX:8A:1B
+12-28 22:29:33.486 14715 14715 D BluetoothAdapter: getActiveDevices(profile= HEARING_AID)
+12-28 22:29:33.487 15189 15447 I BluetoothAdapterService: getActiveDevices: Hearing Aid devices: Left[null] - Right[null]
+12-28 22:29:33.488 14715 14715 D BluetoothEventManager: DeviceFoundHandler created new CachedBluetoothDevice XX:XX:XX:XX:8A:1B
+12-28 22:29:34.066 15189 15210 I bt_btif_dm: system/btif/src/btif_dm.cc:1480 btif_dm_search_devices_evt: xx:xx:xx:xx:36:aa CoD: 0x000000 -> 0x240428
+12-28 22:29:34.069 15189 15219 I BluetoothRemoteDevices: deviceFoundCallback: Remote Address is:XX:XX:XX:XX:36:AA
+12-28 22:29:34.073 14715 14715 D BluetoothAdapter: getActiveDevices(profile= HEARING_AID)
+12-28 22:29:34.074 15189 15447 I BluetoothAdapterService: getActiveDevices: Hearing Aid devices: Left[null] - Right[null]
+12-28 22:29:34.075 14715 14715 D BluetoothEventManager: DeviceFoundHandler created new CachedBluetoothDevice XX:XX:XX:XX:36:AA
+12-28 22:29:35.278 15189 15210 E bt_btm_ble: system/stack/btm/btm_ble_gap.cc:1559 btm_ble_scan_filt_param_cfg_evt: 4
+12-28 22:29:35.279 15189 15210 I bluetooth: system/stack/btm/btm_inq.cc:1824 btm_process_inq_complete: Inquiry params is not clear so not sending callback inq_parms:1
+12-28 22:29:35.286 15189 15210 E bt_btu_hcif: system/stack/btu/btu_hcif.cc:1013 btu_hcif_hdl_command_complete: Command complete for opcode:0x2042 should not be handled here
+12-28 22:29:35.295 15189 15210 E bt_btu_hcif: system/stack/btu/btu_hcif.cc:1013 btu_hcif_hdl_command_complete: Command complete for opcode:0x2041 should not be handled here
+12-28 22:29:35.819 15189 15216 I droid.bluetooth: system/gd/hci/remote_name_request.cc:60 StartRemoteNameRequest: Enqueuing remote name request to xx:xx:xx:xx:8a:1b
+12-28 22:29:35.819 15189 15216 I bluetooth: system/gd/hci/acl_manager/acl_scheduler.cc:168 try_dequeue_next_operation: Pending connections is not empty; so sending next connection
+12-28 22:29:35.819 15189 15216 I droid.bluetooth: system/gd/hci/remote_name_request.cc:118 actually_start_remote_name_request: Starting remote name request to xx:xx:xx:xx:8a:1b
+12-28 22:29:35.826 15189 15216 I droid.bluetooth: system/gd/hci/remote_name_request.cc:145 on_start_remote_name_request_status: Started remote name request peer:xx:xx:xx:xx:8a:1b status:SUCCESS(0x00)
+12-28 22:29:37.290 15189 15447 W Parcel  : Attempt to read object from Parcel 0x78a4938250 at offset 104 that is not in the object list
+12-28 22:29:37.290 15189 15447 E Parcel  : Attempt to read from protected data in Parcel 0x78a4938250
+12-28 22:29:37.290 15189 15447 E Parcel  : Attempt to read from protected data in Parcel 0x78a4938250
+12-28 22:29:37.290 15189 15447 W Binder  : Caught a RuntimeException from the binder stub implementation.
+12-28 22:29:37.290 15189 15447 W Binder  : android.os.BadParcelableException: Parcel data not fully consumed, unread size: 32
+12-28 22:29:37.290 15189 15447 W Binder  : 	at android.os.Parcel.enforceNoDataAvail(Parcel.java:1059)
+12-28 22:29:37.290 15189 15447 W Binder  : 	at android.bluetooth.IBluetooth$Stub.onTransact(IBluetooth.java:1251)
+12-28 22:29:37.290 15189 15447 W Binder  : 	at android.os.Binder.execTransactInternal(Binder.java:1505)
+12-28 22:29:37.290 15189 15447 W Binder  : 	at android.os.Binder.execTransact(Binder.java:1444)
+12-28 22:29:50.224 15626 15626 W BpBinder: Linking to death on android.gui.ISurfaceComposer but there are no threads (yet?) listening to incoming transactions. See ProcessState::startThreadPool and ProcessState::setThreadPoolMaxThreadCount. Generally you should setup the binder threadpool before other initialization steps.
+12-28 22:29:50.224 15626 15626 W ProcessState: Extra binder thread started, but 0 threads requested. Do not use *startThreadPool when zero threads are requested.
+12-28 22:29:50.485   141   141 I BpBinder: onLastStrongRef automatically unlinking death recipients: 

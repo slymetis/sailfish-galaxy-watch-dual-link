@@ -1,0 +1,613 @@
+# Sanitized: Bluetooth addresses replaced (AA..01 = the watch, BB..01 = the phone's controller, CC.. = other nearby devices);
+# long hex payloads truncated. Captured 2026-12-28, Sailfish OS 5.2.0.22, appsupport-bridge-bt 0.9.8-1.6.1, bridge debug on.
+# Source: journalctl -f (all units), markers HH-MARK = test steps
+Dec 28 22:29:14.953600 JollaPhone2026 appsupport-bridge-bt[5091]: Debug logging enabled
+Dec 28 22:29:14.955766 JollaPhone2026 appsupport-bridge-bt-aidl[5324]: DebugEnabled changed: enabled
+Dec 28 22:29:16.975725 JollaPhone2026 HH-MARK[12939]: === STEP1 22:29:16 createBond via bridge
+Dec 28 22:29:16.984898 JollaPhone2026 appsupport-bridge-bt[5091]: createBond requested: AA:AA:AA:AA:AA:01
+Dec 28 22:29:16.987108 JollaPhone2026 appsupport-bridge-bt[5091]: createBond: adding routing for AA:AA:AA:AA:AA:01
+Dec 28 22:29:16.987108 JollaPhone2026 appsupport-bridge-bt[5091]: createBond: calling callback for AA:AA:AA:AA:AA:01
+Dec 28 22:29:16.989711 JollaPhone2026 appsupport-bridge-bt-aidl[5324]: AIDL createBond requested: AA:AA:AA:AA:AA:01
+Dec 28 22:29:16.989711 JollaPhone2026 appsupport-bridge-bt-aidl[5324]: AIDL createBond: calling AppSupport binder for AA:AA:AA:AA:AA:01
+Dec 28 22:29:16.989711 JollaPhone2026 appsupport-bridge-bt-aidl[5324]: AppSupportBinder::createBond start: device=AA:AA:AA:AA:AA:01
+Dec 28 22:29:16.989711 JollaPhone2026 appsupport-bridge-bt-aidl[5324]: AppSupportBinder::createBond using oneway createBond (v>=13)
+Dec 28 22:29:16.989711 JollaPhone2026 appsupport-bridge-bt-aidl[5324]: AppSupportBinder::createBond oneway sent
+Dec 28 22:29:16.989711 JollaPhone2026 appsupport-bridge-bt-aidl[5324]: AppSupportBinder::createBond done
+Dec 28 22:29:16.989711 JollaPhone2026 appsupport-bridge-bt-aidl[5324]: AIDL createBond: binder returned true for AA:AA:AA:AA:AA:01
+Dec 28 22:29:16.992406 JollaPhone2026 appsupport-bridge-bt[5091]: createBond: callback returned OK for AA:AA:AA:AA:AA:01
+Dec 28 22:29:25.006681 JollaPhone2026 HH-MARK[12945]: === STEP2 22:29:24 Android Pair new device page
+Dec 28 22:29:25.279256 JollaPhone2026 appsupport-bridge-bt[5091]: Binder call from AppSupport: code=2 flags=0x0 oneway=0
+Dec 28 22:29:25.279256 JollaPhone2026 appsupport-bridge-bt[5091]: Binder recv code=2 flags=0x0 oneway=0
+Dec 28 22:29:25.279256 JollaPhone2026 appsupport-bridge-bt[5091]: Binder vec ptr=0x74cc3e20a0 elemsize=1 count=11
+Dec 28 22:29:25.279256 JollaPhone2026 appsupport-bridge-bt[5091]: sendHciCommand called from AppSupport (flags=0x0 oneway=0 opcode=0x2041)
+Dec 28 22:29:25.279256 JollaPhone2026 appsupport-bridge-bt[5091]: Data: |41|20|08|01|00|01|01|a0|00|a0|00|
+Dec 28 22:29:25.279256 JollaPhone2026 appsupport-bridge-bt[5091]: Received opcode: 2041
+Dec 28 22:29:25.279256 JollaPhone2026 appsupport-bridge-bt[5091]: Untested command: 2041
+Dec 28 22:29:25.279256 JollaPhone2026 appsupport-bridge-bt[5091]: waiting_command set: 0x2041 (pending=1)
+Dec 28 22:29:25.279256 JollaPhone2026 appsupport-bridge-bt[5091]: Writing AppSupport command type: 1 len: 11
+Dec 28 22:29:25.279256 JollaPhone2026 appsupport-bridge-bt[5091]: AppSupport send packet: 1  41  20  8  1  0  1  1  a0  0  a0  0
+Dec 28 22:29:25.279256 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=AppSupport type=0x01 len=12)
+Dec 28 22:29:25.279256 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from AppSupport len=12 type=0x01
+Dec 28 22:29:25.279256 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  41  20  8  1  0  1  1  a0  0  a0  0
+Dec 28 22:29:25.282072 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.282655 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401412000
+Dec 28 22:29:25.282655 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:25.282655 JollaPhone2026 appsupport-bridge-bt[5091]: waiting_command done: 0x2041 (pending=0)
+Dec 28 22:29:25.282655 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:25.282655 JollaPhone2026 appsupport-bridge-bt[5091]: Sending to AppSupport 4: 0x0e0401412000
+Dec 28 22:29:25.284109 JollaPhone2026 appsupport-bridge-bt[5091]: Binder call from AppSupport: code=2 flags=0x0 oneway=0
+Dec 28 22:29:25.284109 JollaPhone2026 appsupport-bridge-bt[5091]: Binder recv code=2 flags=0x0 oneway=0
+Dec 28 22:29:25.284109 JollaPhone2026 appsupport-bridge-bt[5091]: Binder vec ptr=0x74cc3e20a0 elemsize=1 count=9
+Dec 28 22:29:25.284109 JollaPhone2026 appsupport-bridge-bt[5091]: sendHciCommand called from AppSupport (flags=0x0 oneway=0 opcode=0x2042)
+Dec 28 22:29:25.284109 JollaPhone2026 appsupport-bridge-bt[5091]: Data: |42|20|06|01|00|00|00|00|00|
+Dec 28 22:29:25.284109 JollaPhone2026 appsupport-bridge-bt[5091]: Received opcode: 2042
+Dec 28 22:29:25.284109 JollaPhone2026 appsupport-bridge-bt[5091]: Dispatching AppSupport opcode 0x2042 (LE set extended scan enable) len=9 waiting=0xffffffff pending=0
+Dec 28 22:29:25.285088 JollaPhone2026 appsupport-bridge-bt[5091]: LE set extended scan enable: 1 0
+Dec 28 22:29:25.285088 JollaPhone2026 appsupport-bridge-bt[5091]: AppSupport LE ext scan enable request: enable=1 dup=0 duration=0x0000 period=0x0000 pair_target=BlueZ bluez(c=0 le_scan=0 scan=1) alien(le_scan=0 scan=0 inquiry=0) discovery=0 waiting=0xffffffff pending=0
+Dec 28 22:29:25.285088 JollaPhone2026 appsupport-bridge-bt[5091]: Applying direct AppSupport LE scan command (opcode=0x2042 enable=1 reason=LE extended scan enable)
+Dec 28 22:29:25.285088 JollaPhone2026 appsupport-bridge-bt[5091]: Writing AppSupport command type: 1 len: 9
+Dec 28 22:29:25.285088 JollaPhone2026 appsupport-bridge-bt[5091]: AppSupport send packet: 1  42  20  6  1  0  0  0  0  0
+Dec 28 22:29:25.285088 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=AppSupport type=0x01 len=10)
+Dec 28 22:29:25.285088 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from AppSupport len=10 type=0x01
+Dec 28 22:29:25.285088 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  42  20  6  1  0  0  0  0  0
+Dec 28 22:29:25.285088 JollaPhone2026 appsupport-bridge-bt[5091]: Write LE extended scan enable done
+Dec 28 22:29:25.285088 JollaPhone2026 appsupport-bridge-bt[5091]: AppSupport LE ext scan enable state after handling: alien(le_scan=1 scan=0 inquiry=0) discovery=0 is_ext_scan=1
+Dec 28 22:29:25.285088 JollaPhone2026 appsupport-bridge-bt[5091]: Response: Command Complete opcode=0x2042 status=0x00
+Dec 28 22:29:25.285886 JollaPhone2026 appsupport-bridge-bt[5091]: Binder call from AppSupport: code=2 flags=0x0 oneway=0
+Dec 28 22:29:25.286126 JollaPhone2026 appsupport-bridge-bt[5091]: Binder recv code=2 flags=0x0 oneway=0
+Dec 28 22:29:25.286582 JollaPhone2026 appsupport-bridge-bt[5091]: Binder vec ptr=0x74cc3e20a0 elemsize=1 count=8
+Dec 28 22:29:25.286582 JollaPhone2026 appsupport-bridge-bt[5091]: sendHciCommand called from AppSupport (flags=0x0 oneway=0 opcode=0x0401)
+Dec 28 22:29:25.286582 JollaPhone2026 appsupport-bridge-bt[5091]: Data: |01|04|05|33|8b|9e|0a|00|
+Dec 28 22:29:25.286582 JollaPhone2026 appsupport-bridge-bt[5091]: Received opcode: 401
+Dec 28 22:29:25.286582 JollaPhone2026 appsupport-bridge-bt[5091]: Response: Command Complete opcode=0x0401 status=0x00
+Dec 28 22:29:25.286582 JollaPhone2026 appsupport-bridge-bt[5091]: Inquiry
+Dec 28 22:29:25.286582 JollaPhone2026 appsupport-bridge-bt[5091]: Starting discovery for inquiry start (bredr)
+Dec 28 22:29:25.287413 JollaPhone2026 appsupport-bridge-bt[5091]: Inquiry DONE
+Dec 28 22:29:25.288814 JollaPhone2026 appsupport-bridge-bt[5091]: Binder call from AppSupport: code=2 flags=0x0 oneway=0
+Dec 28 22:29:25.289331 JollaPhone2026 appsupport-bridge-bt[5091]: Binder recv code=2 flags=0x0 oneway=0
+Dec 28 22:29:25.289331 JollaPhone2026 appsupport-bridge-bt[5091]: Binder vec ptr=0x74cc3e20a0 elemsize=1 count=7
+Dec 28 22:29:25.289331 JollaPhone2026 appsupport-bridge-bt[5091]: sendHciCommand called from AppSupport (flags=0x0 oneway=0 opcode=0x0c3a)
+Dec 28 22:29:25.289331 JollaPhone2026 appsupport-bridge-bt[5091]: Data: |3a|0c|04|01|33|8b|9e|
+Dec 28 22:29:25.289331 JollaPhone2026 appsupport-bridge-bt[5091]: Received opcode: c3a
+Dec 28 22:29:25.289331 JollaPhone2026 appsupport-bridge-bt[5091]: Returning failure: 3a c
+Dec 28 22:29:25.289331 JollaPhone2026 appsupport-bridge-bt[5091]: Response: Command Complete opcode=0x0c3a status=0x1f (failure)
+Dec 28 22:29:25.289939 JollaPhone2026 appsupport-bridge-bt[5091]: Packet from BlueZ: 1, 2005!
+Dec 28 22:29:25.290123 JollaPhone2026 appsupport-bridge-bt[5091]: Write packet: 2005
+Dec 28 22:29:25.290257 JollaPhone2026 appsupport-bridge-bt[5091]: Storing LE set random address command from BlueZ
+Dec 28 22:29:25.290365 JollaPhone2026 appsupport-bridge-bt[5091]: AppSupport LE random address needs restore (BlueZ set random address)
+Dec 28 22:29:25.290492 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=BlueZ type=0x01 len=10)
+Dec 28 22:29:25.290681 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.290809 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401422000
+Dec 28 22:29:25.290902 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:25.291010 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:25.291121 JollaPhone2026 appsupport-bridge-bt[5091]: Pausing physical LE scan before BlueZ opcode=0x2005
+Dec 28 22:29:25.291209 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=10 type=0x01
+Dec 28 22:29:25.291322 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  42  20  6  0  0  0  0  0  0
+Dec 28 22:29:25.291506 JollaPhone2026 appsupport-bridge-bt[5091]: Nothing to send?
+Dec 28 22:29:25.292684 JollaPhone2026 appsupport-bridge-bt[5091]: Binder call from AppSupport: code=2 flags=0x0 oneway=0
+Dec 28 22:29:25.292684 JollaPhone2026 appsupport-bridge-bt[5091]: Binder recv code=2 flags=0x0 oneway=0
+Dec 28 22:29:25.292684 JollaPhone2026 appsupport-bridge-bt[5091]: Binder vec ptr=0x74cc3e20a0 elemsize=1 count=4
+Dec 28 22:29:25.292684 JollaPhone2026 appsupport-bridge-bt[5091]: sendHciCommand called from AppSupport (flags=0x0 oneway=0 opcode=0x0c1a)
+Dec 28 22:29:25.292684 JollaPhone2026 appsupport-bridge-bt[5091]: Data: |1a|0c|01|03|
+Dec 28 22:29:25.292684 JollaPhone2026 appsupport-bridge-bt[5091]: Received opcode: c1a
+Dec 28 22:29:25.292958 JollaPhone2026 appsupport-bridge-bt[5091]: Response: Command Complete opcode=0x0c1a status=0x00
+Dec 28 22:29:25.292958 JollaPhone2026 appsupport-bridge-bt[5091]: Write scan enable: 0x03 (inquiry=1 page=1)
+Dec 28 22:29:25.294425 JollaPhone2026 appsupport-bridge-bt[5091]: Write scan enable done
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: Binder call from AppSupport: code=2 flags=0x0 oneway=0
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: Binder recv code=2 flags=0x0 oneway=0
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: Binder vec ptr=0x74cc3e20a0 elemsize=1 count=4
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: sendHciCommand called from AppSupport (flags=0x0 oneway=0 opcode=0x0c1a)
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: Data: |1a|0c|01|03|
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: Received opcode: c1a
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: Response: Command Complete opcode=0x0c1a status=0x00
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: Write scan enable: 0x03 (inquiry=1 page=1)
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: Write scan enable done
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401422000
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=10 type=0x01
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  5  20  6  13  cc  7b  73  3c  19
+Dec 28 22:29:25.296079 JollaPhone2026 appsupport-bridge-bt[5091]: Nothing to send?
+Dec 28 22:29:25.300255 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.300255 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401052000
+Dec 28 22:29:25.300255 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:25.300255 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:25.300255 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=10 type=0x01
+Dec 28 22:29:25.300255 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  42  20  6  1  0  0  0  0  0
+Dec 28 22:29:25.300431 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:25.300632 JollaPhone2026 appsupport-bridge-bt[5091]: Packet from BlueZ: 1, 2041!
+Dec 28 22:29:25.300632 JollaPhone2026 appsupport-bridge-bt[5091]: Write packet: 2041
+Dec 28 22:29:25.300632 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=BlueZ type=0x01 len=17)
+Dec 28 22:29:25.302984 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.302984 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401422000
+Dec 28 22:29:25.303078 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:25.303078 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:25.303078 JollaPhone2026 appsupport-bridge-bt[5091]: Pausing physical LE scan before BlueZ opcode=0x2041
+Dec 28 22:29:25.303078 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=10 type=0x01
+Dec 28 22:29:25.303078 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  42  20  6  0  0  0  0  0  0
+Dec 28 22:29:25.303121 JollaPhone2026 appsupport-bridge-bt[5091]: Nothing to send?
+Dec 28 22:29:25.305553 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.305553 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401422000
+Dec 28 22:29:25.305553 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:25.305553 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:25.305816 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=17 type=0x01
+Dec 28 22:29:25.305816 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  41  20  d  1  0  5  1  12  0  12  0  1  36  0  36  0
+Dec 28 22:29:25.305816 JollaPhone2026 appsupport-bridge-bt[5091]: Nothing to send?
+Dec 28 22:29:25.307883 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.307883 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401412000
+Dec 28 22:29:25.307883 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:25.307883 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:25.308099 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=10 type=0x01
+Dec 28 22:29:25.308099 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  42  20  6  1  0  0  0  0  0
+Dec 28 22:29:25.308099 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:25.308224 JollaPhone2026 appsupport-bridge-bt[5091]: Packet from BlueZ: 1, 2042!
+Dec 28 22:29:25.308224 JollaPhone2026 appsupport-bridge-bt[5091]: Write packet: 2042
+Dec 28 22:29:25.308224 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=BlueZ type=0x01 len=10)
+Dec 28 22:29:25.314527 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.314527 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401422000
+Dec 28 22:29:25.314527 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:25.314527 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:25.314527 JollaPhone2026 appsupport-bridge-bt[5091]: Pausing physical LE scan before BlueZ opcode=0x2042
+Dec 28 22:29:25.314527 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=10 type=0x01
+Dec 28 22:29:25.314527 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  42  20  6  0  0  0  0  0  0
+Dec 28 22:29:25.314527 JollaPhone2026 appsupport-bridge-bt[5091]: Nothing to send?
+Dec 28 22:29:25.317115 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.317588 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401422000
+Dec 28 22:29:25.317588 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:25.317588 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:25.317588 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=10 type=0x01
+Dec 28 22:29:25.317588 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  42  20  6  1  1  0  0  0  0
+Dec 28 22:29:25.317588 JollaPhone2026 appsupport-bridge-bt[5091]: Nothing to send?
+Dec 28 22:29:25.320524 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.320524 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401422000
+Dec 28 22:29:25.320524 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:25.321736 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:25.321736 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:25.321736 JollaPhone2026 appsupport-bridge-bt[5091]: Packet from BlueZ: 1, 0c3a!
+Dec 28 22:29:25.321736 JollaPhone2026 appsupport-bridge-bt[5091]: Write packet: c3a
+Dec 28 22:29:25.321736 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=BlueZ type=0x01 len=8)
+Dec 28 22:29:25.321736 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=8 type=0x01
+Dec 28 22:29:25.321736 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  3a  c  4  1  33  8b  9e
+Dec 28 22:29:25.324925 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.325468 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e04013a0c00
+Dec 28 22:29:25.325468 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:25.325468 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:25.325468 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:25.325468 JollaPhone2026 appsupport-bridge-bt[5091]: Packet from BlueZ: 1, 0c1a!
+Dec 28 22:29:25.325468 JollaPhone2026 appsupport-bridge-bt[5091]: Write packet: c1a
+Dec 28 22:29:25.325468 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=BlueZ type=0x01 len=5)
+Dec 28 22:29:25.325468 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=5 type=0x01
+Dec 28 22:29:25.325468 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  1a  c  1  3
+Dec 28 22:29:25.328468 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.328468 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e04011a0c00
+Dec 28 22:29:25.328468 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:25.328468 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:25.328468 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:25.329772 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.329772 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e570d...[rest redacted]
+Dec 28 22:29:25.329772 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/57
+Dec 28 22:29:25.329772 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=89 is_ext_scan=1
+Dec 28 22:29:25.329772 JollaPhone2026 appsupport-bridge-bt[5091]: Dropping non-legacy extended advertising report: type=0x0001
+Dec 28 22:29:25.329772 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:25.447091 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.447091 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e540d...[rest redacted]
+Dec 28 22:29:25.447091 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/54
+Dec 28 22:29:25.447278 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=86 is_ext_scan=1
+Dec 28 22:29:25.447278 JollaPhone2026 appsupport-bridge-bt[5091]: Dropping non-legacy extended advertising report: type=0x0001
+Dec 28 22:29:25.447278 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:25.855600 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.855600 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:25.855600 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:25.855600 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:25.855600 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:25.856724 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.856724 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e290d...[rest redacted]
+Dec 28 22:29:25.856724 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/29
+Dec 28 22:29:25.856724 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=43 is_ext_scan=1
+Dec 28 22:29:25.856724 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:25.965243 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.965243 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e390d...[rest redacted]
+Dec 28 22:29:25.965243 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/39
+Dec 28 22:29:25.965243 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=59 is_ext_scan=1
+Dec 28 22:29:25.965243 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:25.974199 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.974199 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:25.974199 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:25.974199 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:25.974199 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:25.975036 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:25.975144 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e1a0d...[rest redacted]
+Dec 28 22:29:25.975144 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/1a
+Dec 28 22:29:25.975144 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=28 is_ext_scan=1
+Dec 28 22:29:25.975144 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:26.227261 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:26.227261 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:26.227261 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:26.227261 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:26.227261 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:26.228775 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:26.228775 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e1a0d...[rest redacted]
+Dec 28 22:29:26.228775 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/1a
+Dec 28 22:29:26.228775 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=28 is_ext_scan=1
+Dec 28 22:29:26.228775 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:26.230032 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:26.230032 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2f0d...[rest redacted]
+Dec 28 22:29:26.230032 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2f
+Dec 28 22:29:26.230597 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=49 is_ext_scan=1
+Dec 28 22:29:26.230597 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:26.230597 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:26.230597 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e220d...[rest redacted]
+Dec 28 22:29:26.230597 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/22
+Dec 28 22:29:26.230597 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=36 is_ext_scan=1
+Dec 28 22:29:26.230597 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:26.465741 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:26.465741 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:26.465741 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:26.465741 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:26.465741 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:26.980283 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:26.980283 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2f0d...[rest redacted]
+Dec 28 22:29:26.980283 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2f
+Dec 28 22:29:26.980283 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=49 is_ext_scan=1
+Dec 28 22:29:26.980283 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:26.981428 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:26.981428 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e220d...[rest redacted]
+Dec 28 22:29:26.981428 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/22
+Dec 28 22:29:26.981428 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=36 is_ext_scan=1
+Dec 28 22:29:26.981428 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:27.034845 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:27.034845 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e390d...[rest redacted]
+Dec 28 22:29:27.034845 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/39
+Dec 28 22:29:27.034845 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=59 is_ext_scan=1
+Dec 28 22:29:27.035059 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:27.150838 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:27.150838 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:27.150838 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:27.150838 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:27.150838 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:27.151106 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:27.151106 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e290d...[rest redacted]
+Dec 28 22:29:27.151106 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/29
+Dec 28 22:29:27.151106 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=43 is_ext_scan=1
+Dec 28 22:29:27.151235 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:27.219313 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:27.219313 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:27.219313 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:27.219313 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:27.219534 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:27.355117 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:27.355117 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e390d...[rest redacted]
+Dec 28 22:29:27.355117 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/39
+Dec 28 22:29:27.355117 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=59 is_ext_scan=1
+Dec 28 22:29:27.355117 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:27.478010 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:27.478010 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:27.478010 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:27.478010 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:27.478010 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:27.643512 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:27.643512 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:27.643512 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:27.643512 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:27.643512 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:27.644394 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:27.644394 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2a0d...[rest redacted]
+Dec 28 22:29:27.644394 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2a
+Dec 28 22:29:27.644394 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=44 is_ext_scan=1
+Dec 28 22:29:27.644394 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:27.744658 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:27.744658 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2f0d...[rest redacted]
+Dec 28 22:29:27.744658 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2f
+Dec 28 22:29:27.744658 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=49 is_ext_scan=1
+Dec 28 22:29:27.744658 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:27.747203 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:27.747203 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e220d...[rest redacted]
+Dec 28 22:29:27.747203 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/22
+Dec 28 22:29:27.747203 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=36 is_ext_scan=1
+Dec 28 22:29:27.747402 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:27.804397 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:27.804397 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:27.804397 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:27.804397 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:27.804598 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:27.805119 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:27.805119 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e290d...[rest redacted]
+Dec 28 22:29:27.805119 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/29
+Dec 28 22:29:27.805119 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=43 is_ext_scan=1
+Dec 28 22:29:27.805119 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:27.982285 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:27.982285 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e390d...[rest redacted]
+Dec 28 22:29:27.982285 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/39
+Dec 28 22:29:27.982285 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=59 is_ext_scan=1
+Dec 28 22:29:27.982285 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:28.167400 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:28.167400 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:28.167400 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:28.167400 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:28.167400 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:28.167896 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:28.167896 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2a0d...[rest redacted]
+Dec 28 22:29:28.167896 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2a
+Dec 28 22:29:28.167896 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=44 is_ext_scan=1
+Dec 28 22:29:28.167896 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:28.455355 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:28.455355 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:28.455355 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:28.455355 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:28.455355 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:28.456053 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:28.456053 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e290d...[rest redacted]
+Dec 28 22:29:28.456053 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/29
+Dec 28 22:29:28.456053 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=43 is_ext_scan=1
+Dec 28 22:29:28.456053 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:28.508825 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:28.508825 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2f0d...[rest redacted]
+Dec 28 22:29:28.508825 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2f
+Dec 28 22:29:28.508825 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=49 is_ext_scan=1
+Dec 28 22:29:28.508825 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:28.509603 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:28.509603 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e220d...[rest redacted]
+Dec 28 22:29:28.509603 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/22
+Dec 28 22:29:28.509603 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=36 is_ext_scan=1
+Dec 28 22:29:28.509603 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:28.514527 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:28.514527 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e390d...[rest redacted]
+Dec 28 22:29:28.514527 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/39
+Dec 28 22:29:28.514527 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=59 is_ext_scan=1
+Dec 28 22:29:28.514527 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:28.721592 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:28.721592 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e390d...[rest redacted]
+Dec 28 22:29:28.721592 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/39
+Dec 28 22:29:28.721592 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=59 is_ext_scan=1
+Dec 28 22:29:28.721592 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:28.770202 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:28.770202 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2f0d...[rest redacted]
+Dec 28 22:29:28.770202 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2f
+Dec 28 22:29:28.770202 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=49 is_ext_scan=1
+Dec 28 22:29:28.772284 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:28.772284 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:28.772284 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e220d...[rest redacted]
+Dec 28 22:29:28.772284 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/22
+Dec 28 22:29:28.772284 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=36 is_ext_scan=1
+Dec 28 22:29:28.772284 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:28.830882 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:28.830882 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e390d...[rest redacted]
+Dec 28 22:29:28.830882 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/39
+Dec 28 22:29:28.830882 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=59 is_ext_scan=1
+Dec 28 22:29:28.831129 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:29.002296 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:29.002296 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:29.002296 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:29.002296 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:29.002296 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:29.349589 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:29.349589 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e390d...[rest redacted]
+Dec 28 22:29:29.349589 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/39
+Dec 28 22:29:29.349589 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=59 is_ext_scan=1
+Dec 28 22:29:29.349589 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:29.841028 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:29.841028 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:29.841028 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:29.841028 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:29.841028 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:30.310124 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:30.310124 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e390d...[rest redacted]
+Dec 28 22:29:30.310124 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/39
+Dec 28 22:29:30.310124 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=59 is_ext_scan=1
+Dec 28 22:29:30.310124 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:30.652585 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:30.652585 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:30.652585 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:30.652585 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:30.652585 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:30.684611 JollaPhone2026 appsupport-bridge-bt[5091]: Packet from BlueZ: 1, 2042!
+Dec 28 22:29:30.684611 JollaPhone2026 appsupport-bridge-bt[5091]: Write packet: 2042
+Dec 28 22:29:30.684611 JollaPhone2026 appsupport-bridge-bt[5091]: Ignoring BlueZ LE extended scan disable (0x2042): AppSupport LE scan is active
+Dec 28 22:29:30.684986 JollaPhone2026 appsupport-bridge-bt[5091]: Packet from BlueZ: 1, 0401!
+Dec 28 22:29:30.684986 JollaPhone2026 appsupport-bridge-bt[5091]: Write packet: 401
+Dec 28 22:29:30.684986 JollaPhone2026 appsupport-bridge-bt[5091]: BlueZ inquiry command: lap=9e8b33 length=0x04 max_responses=0
+Dec 28 22:29:30.684986 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=BlueZ type=0x01 len=9)
+Dec 28 22:29:30.684986 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=9 type=0x01
+Dec 28 22:29:30.684986 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  1  4  5  33  8b  9e  4  0
+Dec 28 22:29:30.687741 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:30.687741 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0f0400010104
+Dec 28 22:29:30.687741 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 15/4
+Dec 28 22:29:30.687741 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:30.687741 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:30.757015 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:30.757015 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x2fff01...[rest redacted]
+Dec 28 22:29:30.757015 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 47/ff
+Dec 28 22:29:30.757015 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:30.758163 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended inquiry result to inquiry result with RSSI for AppSupport
+Dec 28 22:29:32.083575 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:32.083575 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x2fff01...[rest redacted]
+Dec 28 22:29:32.083575 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 47/ff
+Dec 28 22:29:32.083575 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:32.083575 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended inquiry result to inquiry result with RSSI for AppSupport
+Dec 28 22:29:33.477596 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:33.477596 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x2fff01...[rest redacted]
+Dec 28 22:29:33.477596 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 47/ff
+Dec 28 22:29:33.477596 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:33.479483 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended inquiry result to inquiry result with RSSI for AppSupport
+Dec 28 22:29:33.980563 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:33.980563 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2d0d...[rest redacted]
+Dec 28 22:29:33.980563 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2d
+Dec 28 22:29:33.980563 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=47 is_ext_scan=1
+Dec 28 22:29:33.981472 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:33.981472 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:33.981472 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e290d...[rest redacted]
+Dec 28 22:29:33.981582 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/29
+Dec 28 22:29:33.981582 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=43 is_ext_scan=1
+Dec 28 22:29:33.981582 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:34.065561 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:34.065561 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x2fff01...[rest redacted]
+Dec 28 22:29:34.065561 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 47/ff
+Dec 28 22:29:34.065561 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:34.065561 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended inquiry result to inquiry result with RSSI for AppSupport
+Dec 28 22:29:35.153306 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:35.153306 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e2f0d...[rest redacted]
+Dec 28 22:29:35.153306 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/2f
+Dec 28 22:29:35.153306 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=49 is_ext_scan=1
+Dec 28 22:29:35.153306 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:35.154761 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:35.154761 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e220d...[rest redacted]
+Dec 28 22:29:35.154761 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/22
+Dec 28 22:29:35.154761 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=36 is_ext_scan=1
+Dec 28 22:29:35.154761 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:35.158011 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:35.158011 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3e390d...[rest redacted]
+Dec 28 22:29:35.158011 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 62/39
+Dec 28 22:29:35.158011 JollaPhone2026 appsupport-bridge-bt[5091]: Converting extended advertising report for AppSupport compatibility: len=59 is_ext_scan=1
+Dec 28 22:29:35.158011 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:35.281124 JollaPhone2026 appsupport-bridge-bt[5091]: Binder call from AppSupport: code=2 flags=0x0 oneway=0
+Dec 28 22:29:35.281124 JollaPhone2026 appsupport-bridge-bt[5091]: Binder recv code=2 flags=0x0 oneway=0
+Dec 28 22:29:35.281124 JollaPhone2026 appsupport-bridge-bt[5091]: Binder vec ptr=0x74cc3e20a0 elemsize=1 count=9
+Dec 28 22:29:35.281124 JollaPhone2026 appsupport-bridge-bt[5091]: sendHciCommand called from AppSupport (flags=0x0 oneway=0 opcode=0x2042)
+Dec 28 22:29:35.281124 JollaPhone2026 appsupport-bridge-bt[5091]: Data: |42|20|06|00|01|00|00|00|00|
+Dec 28 22:29:35.281124 JollaPhone2026 appsupport-bridge-bt[5091]: Received opcode: 2042
+Dec 28 22:29:35.281124 JollaPhone2026 appsupport-bridge-bt[5091]: Dispatching AppSupport opcode 0x2042 (LE set extended scan enable) len=9 waiting=0xffffffff pending=0
+Dec 28 22:29:35.282929 JollaPhone2026 appsupport-bridge-bt[5091]: LE set extended scan enable: 0 1
+Dec 28 22:29:35.282929 JollaPhone2026 appsupport-bridge-bt[5091]: AppSupport LE ext scan enable request: enable=0 dup=1 duration=0x0000 period=0x0000 pair_target=BlueZ bluez(c=0 le_scan=0 scan=1) alien(le_scan=1 scan=1 inquiry=1) discovery=1 waiting=0xffffffff pending=0
+Dec 28 22:29:35.282929 JollaPhone2026 appsupport-bridge-bt[5091]: Applying direct AppSupport LE scan command (opcode=0x2042 enable=0 reason=LE extended scan disable)
+Dec 28 22:29:35.282929 JollaPhone2026 appsupport-bridge-bt[5091]: Writing AppSupport command type: 1 len: 9
+Dec 28 22:29:35.282929 JollaPhone2026 appsupport-bridge-bt[5091]: AppSupport send packet: 1  42  20  6  0  1  0  0  0  0
+Dec 28 22:29:35.282929 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=AppSupport type=0x01 len=10)
+Dec 28 22:29:35.282929 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from AppSupport len=10 type=0x01
+Dec 28 22:29:35.282929 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  42  20  6  0  1  0  0  0  0
+Dec 28 22:29:35.282929 JollaPhone2026 appsupport-bridge-bt[5091]: Write LE extended scan enable done
+Dec 28 22:29:35.282929 JollaPhone2026 appsupport-bridge-bt[5091]: AppSupport LE ext scan enable state after handling: alien(le_scan=0 scan=1 inquiry=1) discovery=1 is_ext_scan=0
+Dec 28 22:29:35.282929 JollaPhone2026 appsupport-bridge-bt[5091]: Response: Command Complete opcode=0x2042 status=0x00
+Dec 28 22:29:35.285322 JollaPhone2026 appsupport-bridge-bt[5091]: Binder call from AppSupport: code=2 flags=0x0 oneway=0
+Dec 28 22:29:35.285322 JollaPhone2026 appsupport-bridge-bt[5091]: Binder recv code=2 flags=0x0 oneway=0
+Dec 28 22:29:35.285322 JollaPhone2026 appsupport-bridge-bt[5091]: Binder vec ptr=0x74cc3e20a0 elemsize=1 count=11
+Dec 28 22:29:35.285322 JollaPhone2026 appsupport-bridge-bt[5091]: sendHciCommand called from AppSupport (flags=0x0 oneway=0 opcode=0x2041)
+Dec 28 22:29:35.285322 JollaPhone2026 appsupport-bridge-bt[5091]: Data: |41|20|08|01|00|01|01|12|00|12|00|
+Dec 28 22:29:35.285322 JollaPhone2026 appsupport-bridge-bt[5091]: Received opcode: 2041
+Dec 28 22:29:35.285322 JollaPhone2026 appsupport-bridge-bt[5091]: Untested command: 2041
+Dec 28 22:29:35.285322 JollaPhone2026 appsupport-bridge-bt[5091]: waiting_command set: 0x2041 (pending=1)
+Dec 28 22:29:35.285322 JollaPhone2026 appsupport-bridge-bt[5091]: Writing AppSupport command type: 1 len: 11
+Dec 28 22:29:35.285322 JollaPhone2026 appsupport-bridge-bt[5091]: AppSupport send packet: 1  41  20  8  1  0  1  1  12  0  12  0
+Dec 28 22:29:35.285322 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=AppSupport type=0x01 len=12)
+Dec 28 22:29:35.288490 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:35.288490 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401422000
+Dec 28 22:29:35.288490 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:35.288929 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:35.288929 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from AppSupport len=12 type=0x01
+Dec 28 22:29:35.288929 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  41  20  8  1  0  1  1  12  0  12  0
+Dec 28 22:29:35.288929 JollaPhone2026 appsupport-bridge-bt[5091]: Nothing to send?
+Dec 28 22:29:35.293365 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:35.293365 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401412000
+Dec 28 22:29:35.293365 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:35.293365 JollaPhone2026 appsupport-bridge-bt[5091]: waiting_command done: 0x2041 (pending=0)
+Dec 28 22:29:35.293365 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:35.293365 JollaPhone2026 appsupport-bridge-bt[5091]: Sending to AppSupport 4: 0x0e0401412000
+Dec 28 22:29:35.461537 JollaPhone2026 appsupport-bridge-bt[5091]: Packet from BlueZ: 1, 2005!
+Dec 28 22:29:35.462077 JollaPhone2026 appsupport-bridge-bt[5091]: Write packet: 2005
+Dec 28 22:29:35.462077 JollaPhone2026 appsupport-bridge-bt[5091]: Storing LE set random address command from BlueZ
+Dec 28 22:29:35.462077 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=BlueZ type=0x01 len=10)
+Dec 28 22:29:35.462077 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=10 type=0x01
+Dec 28 22:29:35.462077 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  5  20  6  4  4b  59  d3  1d  11
+Dec 28 22:29:35.464768 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:35.464768 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401052000
+Dec 28 22:29:35.464768 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:35.464768 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:35.464768 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:35.465006 JollaPhone2026 appsupport-bridge-bt[5091]: Packet from BlueZ: 1, 2041!
+Dec 28 22:29:35.465006 JollaPhone2026 appsupport-bridge-bt[5091]: Write packet: 2041
+Dec 28 22:29:35.465006 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=BlueZ type=0x01 len=17)
+Dec 28 22:29:35.465006 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=17 type=0x01
+Dec 28 22:29:35.465006 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  41  20  d  1  0  5  1  12  0  12  0  1  36  0  36  0
+Dec 28 22:29:35.467364 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:35.467364 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401412000
+Dec 28 22:29:35.467364 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:35.467364 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:35.467364 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:35.467555 JollaPhone2026 appsupport-bridge-bt[5091]: Packet from BlueZ: 1, 2042!
+Dec 28 22:29:35.467555 JollaPhone2026 appsupport-bridge-bt[5091]: Write packet: 2042
+Dec 28 22:29:35.467555 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=BlueZ type=0x01 len=10)
+Dec 28 22:29:35.467555 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=10 type=0x01
+Dec 28 22:29:35.467700 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  42  20  6  1  1  0  0  0  0
+Dec 28 22:29:35.469945 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:35.469945 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401422000
+Dec 28 22:29:35.469945 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:35.469945 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:35.469945 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:35.817078 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:35.817078 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x010100
+Dec 28 22:29:35.817078 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 1/1
+Dec 28 22:29:35.817078 JollaPhone2026 appsupport-bridge-bt[5091]: Stopping discovery immediately for inquiry complete
+Dec 28 22:29:35.817078 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:35.818358 JollaPhone2026 appsupport-bridge-bt[5091]: Sending to AppSupport 4: 0x010100
+Dec 28 22:29:35.818446 JollaPhone2026 appsupport-bridge-bt[5091]: Packet from BlueZ: 1, 2042!
+Dec 28 22:29:35.818446 JollaPhone2026 appsupport-bridge-bt[5091]: Write packet: 2042
+Dec 28 22:29:35.818446 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=BlueZ type=0x01 len=10)
+Dec 28 22:29:35.818446 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=10 type=0x01
+Dec 28 22:29:35.818446 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  42  20  6  0  0  0  0  0  0
+Dec 28 22:29:35.819930 JollaPhone2026 appsupport-bridge-bt[5091]: Binder call from AppSupport: code=2 flags=0x0 oneway=0
+Dec 28 22:29:35.819930 JollaPhone2026 appsupport-bridge-bt[5091]: Binder recv code=2 flags=0x0 oneway=0
+Dec 28 22:29:35.819930 JollaPhone2026 appsupport-bridge-bt[5091]: Binder vec ptr=0x74cc3e20a0 elemsize=1 count=13
+Dec 28 22:29:35.819930 JollaPhone2026 appsupport-bridge-bt[5091]: sendHciCommand called from AppSupport (flags=0x0 oneway=0 opcode=0x0419)
+Dec 28 22:29:35.819930 JollaPhone2026 appsupport-bridge-bt[5091]: Data: |19|04|0a|<CC:CC:CC:CC:CC:01>|01|00|bb|cf|
+Dec 28 22:29:35.819930 JollaPhone2026 appsupport-bridge-bt[5091]: Received opcode: 419
+Dec 28 22:29:35.819930 JollaPhone2026 appsupport-bridge-bt[5091]: waiting_command set: 0x0419 (pending=1)
+Dec 28 22:29:35.819930 JollaPhone2026 appsupport-bridge-bt[5091]: Writing AppSupport command type: 1 len: 13
+Dec 28 22:29:35.819930 JollaPhone2026 appsupport-bridge-bt[5091]: AppSupport send packet: 1  19  4  a  1b  8a  64  50  e3  c0  1  0  bb  cf
+Dec 28 22:29:35.819930 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=AppSupport type=0x01 len=14)
+Dec 28 22:29:35.821417 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:35.821417 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e0401422000
+Dec 28 22:29:35.821417 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:35.822837 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:35.822837 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from AppSupport len=14 type=0x01
+Dec 28 22:29:35.822837 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  19  4  a  1b  8a  64  50  e3  c0  1  0  bb  cf
+Dec 28 22:29:35.822837 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:35.825553 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:35.825553 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0f0400011904
+Dec 28 22:29:35.825553 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 15/4
+Dec 28 22:29:35.825553 JollaPhone2026 appsupport-bridge-bt[5091]: waiting_command done: 0x0419 (pending=0)
+Dec 28 22:29:35.825799 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:35.825799 JollaPhone2026 appsupport-bridge-bt[5091]: Sending to AppSupport 4: 0x0f0400011904
+Dec 28 22:29:37.287502 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:37.287502 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x3d0e<CC:CC:CC:CC:CC:01>0300000000000000
+Dec 28 22:29:37.287502 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 61/e
+Dec 28 22:29:37.287502 JollaPhone2026 appsupport-bridge-bt[5091]: unexpected 3d event, falling back to bonds
+Dec 28 22:29:37.287502 JollaPhone2026 appsupport-bridge-bt[5091]: BDADDR: CC:CC:CC:CC:CC:01
+Dec 28 22:29:37.298970 JollaPhone2026 appsupport-bridge-bt[5091]: unexpected 3d event, falling back to BlueZ
+Dec 28 22:29:37.298970 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:37.370351 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:37.370351 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x07ff00...[rest redacted]
+Dec 28 22:29:37.370351 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 7/ff
+Dec 28 22:29:37.370351 JollaPhone2026 appsupport-bridge-bt[5091]: unexpected remote name request complete; sending to BlueZ
+Dec 28 22:29:37.370351 JollaPhone2026 appsupport-bridge-bt[5091]: BDADDR: CC:CC:CC:CC:CC:01
+Dec 28 22:29:37.370351 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:50.563362 JollaPhone2026 appsupport-bridge-bt[5091]: Binder call from AppSupport: code=2 flags=0x0 oneway=0
+Dec 28 22:29:50.563362 JollaPhone2026 appsupport-bridge-bt[5091]: Binder recv code=2 flags=0x0 oneway=0
+Dec 28 22:29:50.563362 JollaPhone2026 appsupport-bridge-bt[5091]: Binder vec ptr=0x74cc3e20a0 elemsize=1 count=4
+Dec 28 22:29:50.563362 JollaPhone2026 appsupport-bridge-bt[5091]: sendHciCommand called from AppSupport (flags=0x0 oneway=0 opcode=0x0c1a)
+Dec 28 22:29:50.563362 JollaPhone2026 appsupport-bridge-bt[5091]: Data: |1a|0c|01|02|
+Dec 28 22:29:50.564200 JollaPhone2026 appsupport-bridge-bt[5091]: Received opcode: c1a
+Dec 28 22:29:50.564335 JollaPhone2026 appsupport-bridge-bt[5091]: Response: Command Complete opcode=0x0c1a status=0x00
+Dec 28 22:29:50.564446 JollaPhone2026 appsupport-bridge-bt[5091]: Write scan enable: 0x02 (inquiry=0 page=1)
+Dec 28 22:29:50.564702 JollaPhone2026 appsupport-bridge-bt[5091]: Write scan enable done
+Dec 28 22:29:50.565642 JollaPhone2026 appsupport-bridge-bt[5091]: Packet from BlueZ: 1, 0c1a!
+Dec 28 22:29:50.565642 JollaPhone2026 appsupport-bridge-bt[5091]: Write packet: c1a
+Dec 28 22:29:50.565642 JollaPhone2026 appsupport-bridge-bt[5091]: Controller queue size=1 (cmd=1 acl=0 sco=0 origin=BlueZ type=0x01 len=5)
+Dec 28 22:29:50.565642 JollaPhone2026 appsupport-bridge-bt[5091]: Sending controller packet from BlueZ len=5 type=0x01
+Dec 28 22:29:50.565642 JollaPhone2026 appsupport-bridge-bt[5091]: Write to controller: 1  1a  c  1  2
+Dec 28 22:29:50.569020 JollaPhone2026 appsupport-bridge-bt[5091]: Binder call from AppSupport: code=2 flags=0x0 oneway=0
+Dec 28 22:29:50.569020 JollaPhone2026 appsupport-bridge-bt[5091]: Binder recv code=2 flags=0x0 oneway=0
+Dec 28 22:29:50.569020 JollaPhone2026 appsupport-bridge-bt[5091]: Binder vec ptr=0x74cc3e20a0 elemsize=1 count=4
+Dec 28 22:29:50.569020 JollaPhone2026 appsupport-bridge-bt[5091]: sendHciCommand called from AppSupport (flags=0x0 oneway=0 opcode=0x0c1a)
+Dec 28 22:29:50.569020 JollaPhone2026 appsupport-bridge-bt[5091]: Data: |1a|0c|01|02|
+Dec 28 22:29:50.569020 JollaPhone2026 appsupport-bridge-bt[5091]: Received opcode: c1a
+Dec 28 22:29:50.571256 JollaPhone2026 appsupport-bridge-bt[5091]: Response: Command Complete opcode=0x0c1a status=0x00
+Dec 28 22:29:50.571256 JollaPhone2026 appsupport-bridge-bt[5091]: Write scan enable: 0x02 (inquiry=0 page=1)
+Dec 28 22:29:50.571256 JollaPhone2026 appsupport-bridge-bt[5091]: Write scan enable done
+Dec 28 22:29:50.576243 JollaPhone2026 appsupport-bridge-bt[5091]: HCI channel callback
+Dec 28 22:29:50.576243 JollaPhone2026 appsupport-bridge-bt[5091]: HCI data (0x04): 0x0e04011a0c00
+Dec 28 22:29:50.576243 JollaPhone2026 appsupport-bridge-bt[5091]: HCI event packet 14/4
+Dec 28 22:29:50.576243 JollaPhone2026 appsupport-bridge-bt[5091]: HCI command credits set: 1
+Dec 28 22:29:50.576243 JollaPhone2026 appsupport-bridge-bt[5091]: Sending event to BlueZ
+Dec 28 22:29:52.481423 JollaPhone2026 HH-MARK[13108]: === END 22:29:52
+Dec 28 22:29:52.491985 JollaPhone2026 appsupport-bridge-bt[5091]: Debug logging disabled
+Dec 28 22:29:52.493127 JollaPhone2026 appsupport-bridge-bt-aidl[5324]: DebugEnabled changed: disabled
